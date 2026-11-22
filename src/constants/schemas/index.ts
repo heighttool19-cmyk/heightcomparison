@@ -1,5 +1,6 @@
 export { getAboutSchema, ABOUT_SCHEMA } from './about';
 export { getAverageHeightByCountrySchema, AVERAGE_HEIGHT_BY_COUNTRY_SCHEMA } from './averageHeightByCountry';
+export { getBlogsSchema, BLOGS_SCHEMA } from './blogs';
 export { getContactSchema, CONTACT_SCHEMA } from './contact';
 export { getHeightDifferenceSchema, HEIGHT_DIFFERENCE_SCHEMA } from './heightDifference';
 export { getHeightPredictorSchema, HEIGHT_PREDICTOR_SCHEMA } from './heightPredictor';

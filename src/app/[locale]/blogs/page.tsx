@@ -7,6 +7,8 @@ import type { Post } from '@/sanity/lib/types';
 import ErrorBoundary from '@/components/common/ErrorBoundary';
 import { formatLocalizedDate as formatDate, getCanonicalUrl, getAlternateLanguages, getSocialMetadata } from '@/i18n/config';
 import Pagination from '@/components/blog/Pagination';
+import JsonLd from '@/components/common/JsonLd';
+import { getBlogsSchema } from '@/constants/schemas/blogs';
 
 const POSTS_PER_PAGE = 9;
 
@@ -66,6 +68,7 @@ export default async function BlogsPage({
 
     return (
         <ErrorBoundary name="BlogsIndex">
+            <JsonLd data={getBlogsSchema(locale)} />
             <div className="min-h-screen bg-bg">
                 {/* Decorative top gradient */}
                 <div className="pointer-events-none absolute inset-x-0 top-0 h-96 bg-gradient-to-b from-accent/5 to-transparent" />

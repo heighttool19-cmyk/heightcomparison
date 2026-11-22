@@ -5,7 +5,7 @@ export const HOME_SCHEMA = {
       "@type": "Organization",
       "@id": "https://heightcomparisoncalculator.com/#organization",
       "name": "Height Comparison Calculator",
-      "url": "https://heightcomparisoncalculator.com",
+      "url": "https://heightcomparisoncalculator.com/",
       "logo": {
         "@type": "ImageObject",
         "url": "https://heightcomparisoncalculator.com/logo.png",
@@ -17,47 +17,62 @@ export const HOME_SCHEMA = {
     {
       "@type": "WebSite",
       "@id": "https://heightcomparisoncalculator.com/#website",
-      "url": "https://heightcomparisoncalculator.com",
+      "url": "https://heightcomparisoncalculator.com/",
       "name": "Height Comparison Calculator",
       "publisher": {
         "@id": "https://heightcomparisoncalculator.com/#organization"
       },
-      "inLanguage": "en"
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "nl",
+        "ar",
+        "it",
+        "sv",
+        "pl"
+      ]
     },
     {
       "@type": "WebPage",
       "@id": "https://heightcomparisoncalculator.com/#webpage",
       "url": "https://heightcomparisoncalculator.com/",
-      "name": "Height Comparison Chart - Person Height, Character Height & More",
-      "description": "Use Height Comparison Calculator to compare heights online. Create a height comparison chart for people or characters with this easy height comparison website",
+      "name": "Height Comparison Chart - People, Characters & More",
+      "description": "Compare heights visually with our free height comparison chart and calculator. Compare people, celebrities, characters, and objects to scale side by side.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://heightcomparisoncalculator.com/#website"
       },
-      "about": {
-        "@id": "https://heightcomparisoncalculator.com/#tool"
+      "breadcrumb": {
+        "@id": "https://heightcomparisoncalculator.com/#breadcrumb"
       },
       "mainEntity": {
         "@id": "https://heightcomparisoncalculator.com/#tool"
       },
       "primaryImageOfPage": {
-        "@id": "https://heightcomparisoncalculator.com/#example-chart"
-      },
-      "breadcrumb": {
-        "@id": "https://heightcomparisoncalculator.com/#breadcrumb"
+        "@type": "ImageObject",
+        "url": "https://heightcomparisoncalculator.com/height-comparison-chart-example.png",
+        "width": 1200,
+        "height": 630
       },
       "hasPart": {
         "@id": "https://heightcomparisoncalculator.com/#faq"
       },
-      "dateModified": "2026-11-14"
+      "isAccessibleForFree": true
     },
     {
-      "@type": "ImageObject",
-      "@id": "https://heightcomparisoncalculator.com/#example-chart",
-      "url": "https://heightcomparisoncalculator.com/height-comparison-chart-example.png",
-      "caption": "Height comparison chart of a 5'7\" and a 6'1\" person side by side",
-      "width": 1200,
-      "height": 630
+      "@type": "BreadcrumbList",
+      "@id": "https://heightcomparisoncalculator.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://heightcomparisoncalculator.com/"
+        }
+      ]
     },
     {
       "@type": [
@@ -67,19 +82,20 @@ export const HOME_SCHEMA = {
       "@id": "https://heightcomparisoncalculator.com/#tool",
       "name": "Height Comparison Calculator",
       "url": "https://heightcomparisoncalculator.com/",
+      "description": "Compare heights visually with our free height comparison chart and calculator. Compare people, celebrities, characters, and objects to scale side by side.",
+      "inLanguage": "en",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web",
-      "inLanguage": "en",
       "isAccessibleForFree": true,
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "USD"
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
       "publisher": {
         "@id": "https://heightcomparisoncalculator.com/#organization"
       },
-      "description": "Free online tool that draws people, celebrities, fictional characters and objects side by side at true proportional scale, in cm or feet and inches.",
       "featureList": [
         "Compare unlimited subjects on one chart",
         "1,294 celebrity, 1,138 fictional character and 264 object presets",
@@ -92,6 +108,7 @@ export const HOME_SCHEMA = {
     {
       "@type": "FAQPage",
       "@id": "https://heightcomparisoncalculator.com/#faq",
+      "inLanguage": "en",
       "mainEntity": [
         {
           "@type": "Question",
@@ -164,18 +181,6 @@ export const HOME_SCHEMA = {
             "@type": "Answer",
             "text": "Divide centimeters by 2.54 to get inches, then divide by 12 for feet. 169 cm is 66.5 inches, or 5 ft 6.5 in. To go the other way, multiply total inches by 2.54: 5'1\" is 61 inches, or 154.9 cm. The cm to ft button on the chart converts every subject at once."
           }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://heightcomparisoncalculator.com/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://heightcomparisoncalculator.com/"
         }
       ]
     }
