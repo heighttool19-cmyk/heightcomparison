@@ -6,164 +6,139 @@ export const HEIGHT_DIFFERENCE_SCHEMA = {
       "@id": "https://heightcomparisoncalculator.com/#organization",
       "name": "Height Comparison Calculator",
       "url": "https://heightcomparisoncalculator.com/",
-      "logo": "https://heightcomparisoncalculator.com/fr/logo.png"
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://heightcomparisoncalculator.com/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "contact@heightcomparisoncalculator.com"
     },
     {
       "@type": "WebSite",
       "@id": "https://heightcomparisoncalculator.com/#website",
       "url": "https://heightcomparisoncalculator.com/",
       "name": "Height Comparison Calculator",
-      "publisher": { "@id": "https://heightcomparisoncalculator.com/#organization" }
+      "publisher": {
+        "@id": "https://heightcomparisoncalculator.com/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "nl",
+        "ar",
+        "it",
+        "sv",
+        "pl"
+      ]
     },
     {
       "@type": "WebPage",
       "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#webpage",
       "url": "https://heightcomparisoncalculator.com/fr/height-difference-calculator",
-      "name": "Height Difference Calculator",
+      "name": "Différence de taille : calculateur pour couple et tableau",
+      "description": "Calculez la différence de taille entre deux personnes en cm, pouces et pourcentage, avec comparaison de couple et tableau visuel.",
       "inLanguage": "fr",
-      "isPartOf": { "@id": "https://heightcomparisoncalculator.com/#website" },
-      "mainEntity": { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-calculator" },
-      "about": [
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#human-height" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#percentage-difference" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-chart" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#couple-height-difference" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-formula" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#percentage-difference-formula" }
-      ],
-      "citation": [
-        "https://doi.org/10.1371/journal.pone.0054186",
-        "https://tvpollet.github.io/pdfs/Stulp_et_al_2013_PAID.pdf"
+      "isPartOf": {
+        "@id": "https://heightcomparisoncalculator.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#tool"
+      },
+      "hasPart": {
+        "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#faq"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://heightcomparisoncalculator.com/fr"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculateur de différence de taille"
+        }
       ]
     },
     {
-      "@type": ["SoftwareApplication", "WebApplication"],
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-calculator",
-      "name": "Height Difference Calculator",
-      "alternateName": [
-        "Difference in Height Calculator",
-        "Couple Height Difference Calculator"
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
       ],
+      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#tool",
+      "name": "Calculateur de différence de taille",
       "url": "https://heightcomparisoncalculator.com/fr/height-difference-calculator",
+      "description": "Calculez la différence de taille entre deux personnes en cm, pouces et pourcentage, avec comparaison de couple et tableau visuel.",
       "inLanguage": "fr",
-      "mainEntityOfPage": { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#webpage" },
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web",
-      "browserRequirements": "Requires a web browser",
       "isAccessibleForFree": true,
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "publisher": { "@id": "https://heightcomparisoncalculator.com/#organization" },
-      "description": "A free web calculator that subtracts the shorter of two heights from the taller one and shows the gap in centimeters and inches, the percentage difference, and the taller person.",
-      "featureList": [
-        "The calculator subtracts the shorter height from the taller height to find the height difference.",
-        "The calculator shows the height difference in centimeters and inches.",
-        "The calculator divides the gap by the taller height to show the percentage difference.",
-        "The calculator names the taller person.",
-        "The calculator accepts heights in centimeters or feet and inches.",
-        "Switching units converts both inputs and the result at once.",
-        "The results update as you type.",
-        "The calculator is free and needs no account."
-      ],
-      "potentialAction": {
-        "@type": "UseAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "https://heightcomparisoncalculator.com/fr/height-difference-calculator"
-        }
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
-      "about": [
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#percentage-difference" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-chart" },
-        { "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#couple-height-difference" }
-      ]
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#human-height",
-      "name": "Human Height",
-      "sameAs": "https://en.wikipedia.org/wiki/Human_height"
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference",
-      "name": "Height Difference",
-      "description": "The gap between two heights, found by subtracting the shorter height from the taller height."
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#percentage-difference",
-      "name": "Percentage Difference",
-      "description": "The height gap expressed as a percentage of the taller person's height."
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-chart",
-      "name": "Height Difference Chart",
-      "description": "A reference table that lists common height pairings with their gap in cm and their percentage difference."
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#couple-height-difference",
-      "name": "Couple Height Difference",
-      "description": "The height gap between two partners, measured in centimeters or inches."
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#height-difference-formula",
-      "name": "Height Difference Formula",
-      "description": "Height Difference = Taller Height − Shorter Height",
-      "sameAs": "https://en.wikipedia.org/wiki/Subtraction"
-    },
-    {
-      "@type": "DefinedTerm",
-      "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#percentage-difference-formula",
-      "name": "Percentage Difference Formula",
-      "description": "Percentage Difference = (Height Difference ÷ Taller Height) × 100"
+      "publisher": {
+        "@id": "https://heightcomparisoncalculator.com/#organization"
+      }
     },
     {
       "@type": "FAQPage",
       "@id": "https://heightcomparisoncalculator.com/fr/height-difference-calculator#faq",
+      "inLanguage": "fr",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is a normal height difference between couples?",
+          "name": "Quelle est la différence de taille normale dans un couple ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No single gap is normal. In a study of 12,502 UK couples, the man was 14.1 cm (5.6 in) taller on average. Gaps of 10 to 20 cm covered about 42% of couples. The couple height difference calculator shows the gap for any two heights."
+            "text": "Il n'y a pas de norme unique. Dans une grande étude britannique portant sur 12 502 couples, l'homme mesurait en moyenne 14,1 cm (5,6 pouces) de plus. Environ 42% des couples présentaient un écart de 10 à 20 cm. Notre outil vous permet de visualiser n'importe quel écart."
           }
         },
         {
           "@type": "Question",
-          "name": "How do you calculate height difference?",
+          "name": "Comment calcule-t-on la différence de taille ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Subtract the shorter height from the taller height: Height Difference = Taller Height − Shorter Height. For 180 cm and 165 cm, the difference is 15 cm. Divide 15 by 180 and multiply by 100 to get the percentage difference of 8.3%."
+            "text": "Soustrayez la plus petite taille de la plus grande : Différence = Plus Grande Taille − Plus Petite Taille. Pour 180 cm et 165 cm, l'écart est de 15 cm. Pour obtenir le pourcentage, divisez 15 par 180 et multipliez par 100 (8,3%)."
           }
         },
         {
           "@type": "Question",
-          "name": "Can a height difference calculator show percentage difference?",
+          "name": "Le calculateur indique-t-il la différence en pourcentage ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. This difference in height calculator shows the gap in cm or inches and the percentage difference. It divides the gap by the taller person's height and updates both values when either height changes."
+            "text": "Oui. Il affiche l'écart en cm et pouces ainsi que le pourcentage par rapport à la personne la plus grande, actualisé en temps réel."
           }
         },
         {
           "@type": "Question",
-          "name": "Is \"percent taller\" the same as \"percent shorter\"?",
+          "name": "Le « pourcentage plus grand » est-il identique au « pourcentage plus petit » ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Percent shorter divides the gap by the taller height. Percent taller divides it by the shorter height. For 180 cm and 165 cm, Person B is 8.3% shorter and Person A is 9.1% taller."
+            "text": "Non. « Pourcentage plus petit » divise l'écart par la plus grande taille (15 ÷ 180 = 8,3%). « Pourcentage plus grand » divise par la plus petite taille (15 ÷ 165 = 9,1%). Les deux décrivent le même écart de 15 cm."
           }
         },
         {
           "@type": "Question",
-          "name": "What units can be used in a height difference calculator?",
+          "name": "Quelles unités de mesure peut-on utiliser ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This height difference calculator accepts centimeters and feet and inches. Switching units converts both inputs and the result at once."
+            "text": "Le calculateur accepte les centimètres ainsi que les pieds et pouces. Changer d'unité convertit instantanément les saisies et le résultat."
           }
         }
       ]

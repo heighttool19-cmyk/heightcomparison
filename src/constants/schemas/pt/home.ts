@@ -5,10 +5,10 @@ export const HOME_SCHEMA = {
       "@type": "Organization",
       "@id": "https://heightcomparisoncalculator.com/#organization",
       "name": "Height Comparison Calculator",
-      "url": "https://heightcomparisoncalculator.com",
+      "url": "https://heightcomparisoncalculator.com/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://heightcomparisoncalculator.com/pt/logo.png",
+        "url": "https://heightcomparisoncalculator.com/logo.png",
         "width": 512,
         "height": 512
       },
@@ -17,165 +17,162 @@ export const HOME_SCHEMA = {
     {
       "@type": "WebSite",
       "@id": "https://heightcomparisoncalculator.com/#website",
-      "url": "https://heightcomparisoncalculator.com",
+      "url": "https://heightcomparisoncalculator.com/",
       "name": "Height Comparison Calculator",
       "publisher": {
         "@id": "https://heightcomparisoncalculator.com/#organization"
       },
-      "inLanguage": "pt"
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "nl",
+        "ar",
+        "it",
+        "sv",
+        "pl"
+      ]
     },
     {
       "@type": "WebPage",
-      "@id": "https://heightcomparisoncalculator.com/#webpage",
-      "url": "https://heightcomparisoncalculator.com/",
-      "name": "Height Comparison Chart - Person Height, Character Height & More",
-      "description": "Use Height Comparison Calculator to compare heights online. Create a height comparison chart for people or characters with this easy height comparison website",
-      "inLanguage": "pt",
+      "@id": "https://heightcomparisoncalculator.com/pt#webpage",
+      "url": "https://heightcomparisoncalculator.com/pt",
+      "name": "Comparador de altura: compare a altura de pessoas online",
+      "description": "Compare alturas de pessoas, famosos, personagens e objetos em escala real, lado a lado. Comparador de altura grátis e sem cadastro.",
+      "inLanguage": "pt-BR",
       "isPartOf": {
         "@id": "https://heightcomparisoncalculator.com/#website"
       },
-      "about": {
-        "@id": "https://heightcomparisoncalculator.com/#tool"
+      "breadcrumb": {
+        "@id": "https://heightcomparisoncalculator.com/pt#breadcrumb"
       },
       "mainEntity": {
-        "@id": "https://heightcomparisoncalculator.com/#tool"
+        "@id": "https://heightcomparisoncalculator.com/pt#tool"
       },
       "primaryImageOfPage": {
-        "@id": "https://heightcomparisoncalculator.com/#example-chart"
-      },
-      "breadcrumb": {
-        "@id": "https://heightcomparisoncalculator.com/#breadcrumb"
+        "@type": "ImageObject",
+        "url": "https://heightcomparisoncalculator.com/height-comparison-chart-example.png",
+        "width": 1200,
+        "height": 630
       },
       "hasPart": {
-        "@id": "https://heightcomparisoncalculator.com/#faq"
+        "@id": "https://heightcomparisoncalculator.com/pt#faq"
       },
-      "dateModified": "2026-11-14"
+      "isAccessibleForFree": true
     },
     {
-      "@type": "ImageObject",
-      "@id": "https://heightcomparisoncalculator.com/#example-chart",
-      "url": "https://heightcomparisoncalculator.com/pt/height-comparison-chart-example.png",
-      "caption": "Height comparison chart of a 5'7\" and a 6'1\" person side by side",
-      "width": 1200,
-      "height": 630
+      "@type": "BreadcrumbList",
+      "@id": "https://heightcomparisoncalculator.com/pt#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://heightcomparisoncalculator.com/pt"
+        }
+      ]
     },
     {
       "@type": [
         "SoftwareApplication",
         "WebApplication"
       ],
-      "@id": "https://heightcomparisoncalculator.com/#tool",
+      "@id": "https://heightcomparisoncalculator.com/pt#tool",
       "name": "Height Comparison Calculator",
-      "url": "https://heightcomparisoncalculator.com/",
+      "url": "https://heightcomparisoncalculator.com/pt",
+      "description": "Compare alturas de pessoas, famosos, personagens e objetos em escala real, lado a lado. Comparador de altura grátis e sem cadastro.",
+      "inLanguage": "pt-BR",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Web",
-      "inLanguage": "pt",
       "isAccessibleForFree": true,
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "USD"
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
       "publisher": {
         "@id": "https://heightcomparisoncalculator.com/#organization"
-      },
-      "description": "Free online tool that draws people, celebrities, fictional characters and objects side by side at true proportional scale, in cm or feet and inches.",
-      "featureList": [
-        "Compare unlimited subjects on one chart",
-        "1,294 celebrity, 1,138 fictional character and 264 object presets",
-        "Centimeters, meters, feet and inches",
-        "Scale from a few centimeters to 10,000 meters",
-        "PNG download",
-        "Share links"
-      ]
+      }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://heightcomparisoncalculator.com/#faq",
+      "@id": "https://heightcomparisoncalculator.com/pt#faq",
+      "inLanguage": "pt-BR",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How do I compare two people's heights side by side?",
+          "name": "Como comparar a altura de duas pessoas lado a lado?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Click Add Person, enter a name and height in cm or ft/in, and pick a color. Add a second person the same way. The height chart updates instantly at exact proportional scale. You can also search the celebrity database or fictional character panel for pre-loaded heights."
+            "text": "Clique em Adicionar pessoa, digite o nome e a altura em cm ou ft/in e escolha uma cor. Adicione a segunda pessoa da mesma maneira. O gráfico é renderizado instantaneamente em escala proporcional exata. Você também pode pesquisar no banco de dados de celebridades ou personagens fictícios."
           }
         },
         {
           "@type": "Question",
-          "name": "How does the chart calculate proportions?",
+          "name": "Como o gráfico calcula as proporções?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The chart uses a visual ratio engine. If Person A is 170 cm and Person B is 185 cm, the second bar renders at exactly 1.09x the first. That ratio is calculated mathematically from the values entered. Bars use the exact values you enter, and only the text labels round, to the nearest cm or inch."
+            "text": "O gráfico utiliza um motor matemático de proporção visual. Se a Pessoa A mede 170 cm e a Pessoa B mede 185 cm, a segunda barra é renderizada a exatamente 1,09 vezes a primeira, calculada diretamente a partir dos valores inseridos sem arredondamentos distorcidos."
           }
         },
         {
           "@type": "Question",
-          "name": "How many people can I add to one comparison?",
+          "name": "Quantas pessoas posso adicionar a uma única comparação?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "There is no limit. Add as many people, celebrities, fictional characters, and real-world objects as you want. All subjects share one proportional chart and the chart scales automatically."
+            "text": "Não há limite. Adicione quantas pessoas, celebridades, personagens de ficção e objetos do mundo real desejar. Todos compartilham o mesmo gráfico proporcional ajustado automaticamente."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the difference between this tool and the Height Difference Calculator?",
+          "name": "Qual é a diferença entre esta ferramenta e a Calculadora de Diferença de Altura?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "This height comparison tool generates a proportional visual chart for all subjects at true scale. The Height Difference Calculator returns the exact gap between two heights in cm, inches, and percentage. Use the comparison tool to see the visual, and the difference calculator for the precise number."
+            "text": "Esta ferramenta gera um gráfico visual proporcional em escala real para todos os sujeitos. A Calculadora de Diferença de Altura informa a diferença exata entre duas alturas em centímetros, polegadas e porcentagem."
           }
         },
         {
           "@type": "Question",
-          "name": "Who is the tallest person in the world?",
+          "name": "Quem é a pessoa mais alta do mundo?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The tallest living person is Sultan Kösen of Turkey at 251 cm (8 ft 2.8 in), as measured by Guinness World Records in 2011. The tallest person ever recorded was Robert Wadlow of the USA at 272 cm (8 ft 11.1 in). You can add either to this height chart by entering the height in the Add Person panel."
+            "text": "A pessoa viva mais alta é Sultan Kösen, da Turquia, com 251 cm (8 ft 2,8 in), registrado pelo Guinness World Records em 2011. A pessoa mais alta de todos os tempos foi Robert Wadlow, dos EUA, com 272 cm (8 ft 11,1 in)."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the average height by age?",
+          "name": "Qual é a altura média por idade?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Key US benchmarks from CDC data: 4-year-old boy: approx. 103 cm (3 ft 4 in). 10-year-old boy: approx. 138 cm (4 ft 6 in). 10-year-old girl: approx. 138 cm (4 ft 6 in). Adult men (US, 20 and older, 2021 to 2023): 175.0 cm (5 ft 8.9 in). Adult women (US, 20 and older, 2021 to 2023): 161.3 cm (5 ft 3.5 in). Median at age 20 on CDC growth charts: 176.9 cm for men and 163.3 cm for women. For full average height by age tables across all ages and genders, see our Height Weight Percentile Calculator."
+            "text": "Principais parâmetros do CDC dos EUA: Menino de 4 anos: aprox. 103 cm (3 ft 4 in). Menino de 10 anos: aprox. 138 cm (4 ft 6 in). Menina de 10 anos: aprox. 138 cm (4 ft 6 in). Homens adultos (EUA, 20+ anos, 2021-2023): 175,0 cm (5 ft 8,9 in). Mulheres adultas: 161,3 cm (5 ft 3,5 in). Consulte a Calculadora de Percentil de Altura e Peso para tabelas completas."
           }
         },
         {
           "@type": "Question",
-          "name": "Is 2 inches a big height difference?",
+          "name": "2 polegadas (5 cm) é uma grande diferença de altura?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two inches is 5.1 cm, about 3% of an average US man's height of 5'9\" (68.9 in). Side by side, the taller person's eye line sits 2 inches higher, about the short side of a credit card. Enter both heights in the chart to see the gap at true scale."
+            "text": "Duas polegadas equivalem a 5,1 cm, cerca de 3% da altura de um homem americano médio de 5'9\" (175,3 cm). Lado a lado, a linha dos olhos da pessoa mais alta fica 2 polegadas acima, aproximadamente a largura de um cartão de crédito."
           }
         },
         {
           "@type": "Question",
-          "name": "How much taller is 5'10\" than 5'7\"?",
+          "name": "Quanto 5'10\" é mais alto que 5'7\"?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "5'10\" is 3 inches (7.6 cm) taller than 5'7\", or 4.5% taller. In centimeters, that is 177.8 cm against 170.2 cm."
+            "text": "5'10\" é 3 polegadas (7,6 cm) mais alto que 5'7\", ou 4,5% mais alto. Em centímetros, isso representa 177,8 cm contra 170,2 cm."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I convert cm to feet and inches?",
+          "name": "Como converter cm para pés e polegadas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Divide centimeters by 2.54 to get inches, then divide by 12 for feet. 169 cm is 66.5 inches, or 5 ft 6.5 in. To go the other way, multiply total inches by 2.54: 5'1\" is 61 inches, or 154.9 cm. The cm to ft button on the chart converts every subject at once."
+            "text": "Divida os centímetros por 2,54 para obter as polegadas e depois divida por 12 para encontrar os pés. 169 cm equivalem a 66,5 polegadas, ou 5 ft 6,5 in. No sentido inverso, multiplique o total de polegadas por 2,54: 5'1\" são 61 polegadas, ou 154,9 cm."
           }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "@id": "https://heightcomparisoncalculator.com/#breadcrumb",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://heightcomparisoncalculator.com/"
         }
       ]
     }
