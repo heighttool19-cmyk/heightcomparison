@@ -36,7 +36,7 @@ export const ALL_SUPPORTED_LOCALES: AppLocale[] = [
  * - English + German: ['en', 'de']
  * - English + German + Spanish: ['en', 'de', 'es']
  */
-export const PUBLISHED_LOCALES: string[] = ['en'];
+export const PUBLISHED_LOCALES: string[] = ['en', 'de', 'es', 'fr', 'pt'];
 
 export const SUPPORTED_LOCALES: AppLocale[] = ALL_SUPPORTED_LOCALES.filter((loc) =>
   PUBLISHED_LOCALES.includes(loc.code)
