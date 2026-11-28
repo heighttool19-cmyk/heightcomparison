@@ -1,265 +1,171 @@
-import { BASE_URL, ORGANIZATION_SCHEMA } from '@/constants/schemas';
-
-export const HEIGHT_PREDICTOR_SCHEMA =
-{
-    "@context": "https://schema.org",
-    "@graph": [
-
+export const HEIGHT_PREDICTOR_SCHEMA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://heightcomparisoncalculator.com/#organization",
+      "name": "Height Comparison Calculator",
+      "url": "https://heightcomparisoncalculator.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://heightcomparisoncalculator.com/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "contact@heightcomparisoncalculator.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://heightcomparisoncalculator.com/#website",
+      "url": "https://heightcomparisoncalculator.com/",
+      "name": "Height Comparison Calculator",
+      "publisher": {
+        "@id": "https://heightcomparisoncalculator.com/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "nl",
+        "ar",
+        "it",
+        "sv",
+        "pl"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://heightcomparisoncalculator.com/es/height-predictor#webpage",
+      "url": "https://heightcomparisoncalculator.com/es/height-predictor",
+      "name": "Calculadora de altura: ¿cuánto medirá mi hijo?",
+      "description": "Calcula la estatura adulta de tu hijo con el método Khamis-Roche y la talla diana de los padres. Calculadora de altura gratis y sin registro.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://heightcomparisoncalculator.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://heightcomparisoncalculator.com/es/height-predictor#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://heightcomparisoncalculator.com/es/height-predictor#tool"
+      },
+      "hasPart": {
+        "@id": "https://heightcomparisoncalculator.com/es/height-predictor#faq"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://heightcomparisoncalculator.com/es/height-predictor#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "WebSite",
-            "@id": "https://heightcomparisoncalculator.com/#website",
-            "name": "Height Comparison Calculator",
-            "url": "https://heightcomparisoncalculator.com",
-            "publisher": {
-                "@type": "Organization",
-                "@id": "https://heightcomparisoncalculator.com/#organization"
-            }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://heightcomparisoncalculator.com/es"
         },
-
         {
-            "@type": "Organization",
-            "@id": "https://heightcomparisoncalculator.com/#organization",
-            "name": "Height Comparison Calculator",
-            "url": "https://heightcomparisoncalculator.com",
-            "logo": {
-                "@type": "ImageObject",
-                "url": "https://heightcomparisoncalculator.com/es/logo.png",
-                "width": 512,
-                "height": 512
-            }
-        },
-
-        {
-            "@type": "WebPage",
-            "@id": "https://heightcomparisoncalculator.com/es/height-predictor#webpage",
-            "url": "https://heightcomparisoncalculator.com/es/height-predictor",
-            "name": "Height Predictor and Adult Height Calculator",
-            "description": "Use this height calculator to estimate the future height of children, teenagers, and adults based on age, genetics, and growth patterns using scientific prediction models such as the Khamis-Roche method.",
-            "inLanguage": "es",
-            "isPartOf": {
-                "@id": "https://heightcomparisoncalculator.com/#website"
-            },
-            "mainEntity": {
-                "@id": "https://heightcomparisoncalculator.com/es/height-predictor#calculator"
-            },
-            "breadcrumb": {
-                "@id": "https://heightcomparisoncalculator.com/es/height-predictor#breadcrumb"
-            },
-            "hasPart": [
-                { "@id": "https://heightcomparisoncalculator.com/es/height-predictor#faq" },
-                { "@id": "https://heightcomparisoncalculator.com/es/height-predictor#howto" }
-            ],
-            "mentions": [
-                {
-                    "@type": "Thing",
-                    "name": "Human height",
-                    "sameAs": "https://en.wikipedia.org/wiki/Human_height"
-                },
-                {
-                    "@type": "Thing",
-                    "name": "Growth hormone",
-                    "sameAs": "https://en.wikipedia.org/wiki/Growth_hormone"
-                },
-                {
-                    "@type": "Thing",
-                    "name": "Puberty",
-                    "sameAs": "https://en.wikipedia.org/wiki/Puberty"
-                },
-                {
-                    "@type": "Thing",
-                    "name": "Khamis-Roche Method",
-                    "sameAs": "https://pubmed.ncbi.nlm.nih.gov/7936860/"
-                },
-                {
-                    "@type": "Thing",
-                    "name": "Growth chart",
-                    "sameAs": "https://en.wikipedia.org/wiki/Growth_chart"
-                },
-                {
-                    "@type": "Thing",
-                    "name": "Genetics",
-                    "sameAs": "https://en.wikipedia.org/wiki/Genetics"
-                }
-            ]
-        },
-
-        {
-            "@type": [
-                "SoftwareApplication",
-                "WebApplication"
-            ],
-            "@id": "https://heightcomparisoncalculator.com/es/height-predictor#calculator",
-            "name": "Height Predictor and Adult Height Calculator",
-            "url": "https://heightcomparisoncalculator.com/es/height-predictor",
-            "mainEntityOfPage": {
-                "@type": "WebPage",
-                "@id": "https://heightcomparisoncalculator.com/es/height-predictor#webpage"
-            },
-            "applicationCategory": "HealthApplication",
-            "applicationSubCategory": "Health Calculator",
-            "operatingSystem": "Web",
-            "inLanguage": "es",
-            "isAccessibleForFree": true,
-            "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "USD"
-            },
-            "browserRequirements": "Requires a modern web browser (Chrome, Firefox, Safari, Edge or equivalent)",
-            "description": "Online calculator that predicts a child's adult height using genetics, anthropometric measurements, and scientific growth prediction models.",
-            "featureList": "Khamis-Roche height prediction, Mid-parental height calculator, Height unit converter",
-            "potentialAction": {
-                "@type": "UseAction",
-                "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": "https://heightcomparisoncalculator.com/es/height-predictor"
-                }
-            },
-            "isBasedOn": [
-                {
-                    "@type": "ScholarlyArticle",
-                    "name": "Predicting adult stature without using skeletal age: the Khamis-Roche method",
-                    "sameAs": "https://pubmed.ncbi.nlm.nih.gov/7936860/"
-                },
-                {
-                    "@type": "CreativeWork",
-                    "name": "CDC Growth Charts",
-                    "sameAs": "https://www.cdc.gov/growthcharts/"
-                },
-                {
-                    "@type": "CreativeWork",
-                    "name": "WHO Child Growth Standards",
-                    "sameAs": "https://www.who.int/tools/child-growth-standards"
-                }
-            ]
-        },
-
-        {
-            "@type": "FAQPage",
-            "@id": "https://heightcomparisoncalculator.com/es/height-predictor#faq",
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "How tall will I be?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Your adult height depends primarily on your parents' heights and your growth timing. Use the height calculator above. Enter your current age, height, weight, and your parents' heights to get a predicted height range based on the Khamis-Roche growth model. If you are already 18 or older, your growth plates have closed and your adult height is set."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How tall will my son be?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Enter your son's age, current height, weight, and both parents' heights into the Khamis-Roche calculator above. Most boys stop growing between 16 and 18. The Mid-Parental Height Formula can also give a rough estimate: (Father's height + Mother's height + 5 inches) ÷ 2."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is a height calculator accurate?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The Khamis-Roche method (used in this calculator) is one of the most accurate non-clinical height predictors available. In the original study, 9 in 10 predictions fell within 2.1 inches for boys and 1.7 inches for girls. Accuracy improves when the child is older than 4, measurements are precise, and parent heights are correct. Results are always a range, not a guaranteed value."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is any height predictor 100% accurate?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "No. Every height predictor gives a likely range, because genes, puberty timing and health all shift the outcome. Khamis-Roche is the most accurate method without an X-ray, with 9 in 10 predictions within 2.1 inches for boys and 1.7 inches for girls. A bone age X-ray is more accurate, and doctors order one when they suspect a growth disorder."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can parents' height predict my height?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. Inherited genes explain about 80% of height differences between people, and parents' heights are the best everyday measure of those genes. The Mid-Parental Height Formula provides a rough estimate using only this data. However, combining parent heights with the child's current measurements (age, height, weight) through the Khamis-Roche model produces significantly more accurate results."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Can I predict my baby's height?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "For babies and infants, use the Mid-Parental Height Formula calculator above. It requires only the mother's and father's heights. This gives a rough estimated height range. Note that accuracy is lower for babies than for older children, since current growth data is not factored in. Once your child turns 2, the age-2 doubling rule gives a second quick check."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How tall should my child be at their age?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Use the growth chart section above to see the average height range by age for boys and girls. The 50th percentile represents the median height. Healthy children typically fall between the 3rd and 97th percentile. If your child is consistently above or below this range, discuss it with their pediatrician."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What is the most accurate height prediction method?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The most accurate method overall is bone age testing (wrist X-ray), used clinically by doctors. For non-clinical prediction, the Khamis-Roche method is the most accurate available. It uses age, height, weight, and parent heights, with 9 in 10 predictions within 2.1 inches for boys and 1.7 inches for girls. This is the method used in the calculator on this page."
-                    }
-                }
-            ]
-        },
-
-        {
-            "@type": "HowTo",
-            "@id": "https://heightcomparisoncalculator.com/es/height-predictor#howto",
-            "name": "How to Estimate a Child's Adult Height",
-            "description": "Estimate how tall a child may grow using growth prediction models based on genetics and current growth measurements.",
-            "totalTime": "PT1M",
-            "supply": [
-                { "@type": "HowToSupply", "name": "Child's current height" },
-                { "@type": "HowToSupply", "name": "Child's weight" },
-                { "@type": "HowToSupply", "name": "Child's age" },
-                { "@type": "HowToSupply", "name": "Parents' heights" }
-            ],
-            "step": [
-                {
-                    "@type": "HowToStep",
-                    "name": "Enter child information",
-                    "text": "Input the child's age, height, and weight into the calculator."
-                },
-                {
-                    "@type": "HowToStep",
-                    "name": "Enter parents' heights",
-                    "text": "Provide the heights of both parents to include genetics in the prediction."
-                },
-                {
-                    "@type": "HowToStep",
-                    "name": "Calculate the result",
-                    "text": "The calculator applies scientific growth models such as the Khamis-Roche method."
-                },
-                {
-                    "@type": "HowToStep",
-                    "name": "View predicted height",
-                    "text": "The calculator returns an estimated adult height range."
-                }
-            ]
-        },
-
-        {
-            "@type": "BreadcrumbList",
-            "@id": "https://heightcomparisoncalculator.com/es/height-predictor#breadcrumb",
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": "https://heightcomparisoncalculator.com/"
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Height Predictor",
-                    "item": "https://heightcomparisoncalculator.com/es/height-predictor"
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de altura: cuánto medirá tu hijo de adulto"
         }
-
-    ]
-}
-
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "@id": "https://heightcomparisoncalculator.com/es/height-predictor#tool",
+      "name": "Calculadora de altura: cuánto medirá tu hijo de adulto",
+      "url": "https://heightcomparisoncalculator.com/es/height-predictor",
+      "description": "Calcula la estatura adulta de tu hijo con el método Khamis-Roche y la talla diana de los padres. Calculadora de altura gratis y sin registro.",
+      "inLanguage": "es",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://heightcomparisoncalculator.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://heightcomparisoncalculator.com/es/height-predictor#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto mediré?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Su estatura adulta depende principalmente de la estatura de sus padres y del momento de su desarrollo. Utilice la calculadora de estatura anterior ingresando su edad actual, estatura, peso y la estatura de sus padres para obtener un rango previsto según el modelo Khamis-Roche. Si ya tiene 18 años o más, sus placas de crecimiento se han cerrado y su estatura adulta está definida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto medirá mi hijo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ingrese la edad de su hijo, su estatura y peso actuales y la estatura de ambos padres en la calculadora Khamis-Roche arriba. La mayoría de los niños dejan de crecer entre los 16 y 18 años. La fórmula mid-parental también puede brindar una estimación aproximada: (Estatura del padre + Estatura de la madre + 13 cm o 5 pulgadas) ÷ 2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es precisa una calculadora de estatura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El método Khamis-Roche (utilizado en esta calculadora) es uno de los predictores de estatura no clínicos más precisos disponibles. En el estudio original, 9 de cada 10 predicciones se ubicaron dentro de 2,1 pulgadas para niños y 1,7 pulgadas para niñas. La precisión mejora cuando el niño es mayor de 4 años, las medidas son exactas y la estatura de los padres es correcta. Los resultados siempre son un rango, no un valor garantizado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Existe algún predictor de estatura 100% exacto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cada predictor de estatura proporciona un rango probable, ya que los genes, el momento de la pubertad y la salud influyen en el resultado. Khamis-Roche es el método sin rayos X más preciso, con 9 de cada 10 predicciones dentro de 2,1 pulgadas para niños y 1,7 pulgadas para niñas. Una radiografía de edad ósea es más precisa y los médicos la solicitan ante sospechas de trastornos de crecimiento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede la estatura de los padres predecir mi estatura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Los genes heredados explican aproximadamente el 80% de las diferencias de estatura entre personas, y la estatura de los padres es el mejor indicador cotidiano de esos genes. La fórmula mid-parental proporciona una estimación aproximada utilizando solo estos datos. Sin embargo, combinar la estatura de los padres con las medidas actuales del niño (edad, estatura, peso) a través del modelo Khamis-Roche produce resultados significativamente más precisos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo predecir la estatura de mi bebé?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para bebés y niños pequeños, use la calculadora de fórmula mid-parental arriba. Solo requiere la estatura de la madre y del padre, lo que proporciona un rango aproximado. Tenga en cuenta que la precisión es menor en bebés que en niños mayores al no contar con datos de crecimiento actual. Una vez que su hijo cumpla 2 años, la regla de duplicación a los 2 años ofrece una segunda comprobación rápida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto debería medir mi hijo a su edad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consulte la sección de tablas de crecimiento arriba para ver el rango de estatura promedio por edad para niños y niñas. El percentil 50 representa la mediana. Los niños saludables suelen ubicarse entre el percentil 3 y 97. Si su hijo se encuentra constantemente por encima o por debajo de este rango, consúltelo con su pediatra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es el método de predicción de estatura más preciso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El método más preciso en general es la prueba de edad ósea (radiografía de muñeca), utilizada clínicamente por médicos. Para predicciones no clínicas, el método Khamis-Roche es el más exacto disponible: utiliza edad, estatura, peso y estatura de los padres, con 9 de cada 10 predicciones dentro de 2,1 pulgadas para niños y 1,7 pulgadas para niñas. Este es el método utilizado en esta calculadora."
+          }
+        }
+      ]
+    }
+  ]
+};

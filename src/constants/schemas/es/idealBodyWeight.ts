@@ -1,222 +1,139 @@
-import { BASE_URL } from '@/constants/schemas';
-
 export const IDEAL_BODY_WEIGHT_SCHEMA = {
-    "@context": "https://schema.org",
-    "@graph": [
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://heightcomparisoncalculator.com/#organization",
+      "name": "Height Comparison Calculator",
+      "url": "https://heightcomparisoncalculator.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://heightcomparisoncalculator.com/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "contact@heightcomparisoncalculator.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://heightcomparisoncalculator.com/#website",
+      "url": "https://heightcomparisoncalculator.com/",
+      "name": "Height Comparison Calculator",
+      "publisher": {
+        "@id": "https://heightcomparisoncalculator.com/#organization"
+      },
+      "inLanguage": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "pt-BR",
+        "nl",
+        "ar",
+        "it",
+        "sv",
+        "pl"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#webpage",
+      "url": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator",
+      "name": "Calcular peso ideal: calculadora para hombres y mujeres",
+      "description": "Calcula tu peso ideal en kg con las fórmulas de Devine, Robinson, Miller y Hamwi. Incluye peso corporal ajustado para hombres y mujeres.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://heightcomparisoncalculator.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#tool"
+      },
+      "hasPart": {
+        "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#faq"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#breadcrumb",
+      "itemListElement": [
         {
-            "@type": "WebSite",
-            "@id": `${BASE_URL}/#website`,
-            "url": `${BASE_URL}/`,
-            "name": "Height Comparison Calculator",
-            "publisher": {
-                "@type": "Organization",
-                "@id": `${BASE_URL}/#organization`
-            }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://heightcomparisoncalculator.com/es"
         },
         {
-            "@type": "Organization",
-            "@id": `${BASE_URL}/#organization`,
-            "name": "Height Comparison Calculator",
-            "url": `${BASE_URL}/`,
-            "logo": {
-                "@type": "ImageObject",
-                "url": `${BASE_URL}/logo.png`,
-                "width": 512,
-                "height": 512
-            }
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#webpage`,
-            "@type": "WebPage",
-            "name": "Ideal Body Weight Calculator",
-            "url": `${BASE_URL}/ideal-body-weight-calculator`,
-            "isPartOf": {
-                "@id": `${BASE_URL}/#website`
-            },
-            "mainEntity": {
-                "@id": `${BASE_URL}/ideal-body-weight-calculator#ideal-body-weight-calculator`
-            },
-            "breadcrumb": {
-                "@id": `${BASE_URL}/ideal-body-weight-calculator#breadcrumb`
-            },
-            "hasPart": [
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#faq` }
-            ],
-            "about": [
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#ideal-body-weight` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#healthy-weight-range` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#devine-formula` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#robinson-formula` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#hamwi-formula` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#adjusted-body-weight` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#percent-ideal-body-weight` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#body-mass-index` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#pediatrics` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#height` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#weight` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#sex` }
-            ]
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#ideal-body-weight-calculator`,
-            "@type": [
-                "SoftwareApplication",
-                "WebApplication"
-            ],
-            "name": "Ideal Body Weight Calculator",
-            "url": `${BASE_URL}/ideal-body-weight-calculator`,
-            "mainEntityOfPage": {
-                "@type": "WebPage",
-                "@id": `${BASE_URL}/ideal-body-weight-calculator#webpage`
-            },
-            "applicationCategory": "HealthApplication",
-            "applicationSubCategory": "Health Calculator",
-            "operatingSystem": "Web",
-            "isAccessibleForFree": true,
-            "offers": {
-                "@type": "Offer",
-                "price": "0",
-                "priceCurrency": "USD"
-            },
-            "description": "Calculator that estimates ideal body weight using the Devine, Robinson, and Hamwi formulas and provides healthy range, difference from current weight, and pediatric growth-chart based output where relevant.",
-            "featureList": "Calculates ideal body weight, uses Devine formula, uses Robinson formula, uses Hamwi formula, shows healthy weight range, shows difference from current weight, supports metric and imperial units, supports pediatric growth-chart based reference logic.",
-            "potentialAction": {
-                "@type": "UseAction",
-                "target": {
-                    "@type": "EntryPoint",
-                    "urlTemplate": `${BASE_URL}/ideal-body-weight-calculator`
-                }
-            },
-            "about": [
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#ideal-body-weight` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#devine-formula` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#robinson-formula` },
-                { "@id": `${BASE_URL}/ideal-body-weight-calculator#hamwi-formula` }
-            ]
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#ideal-body-weight`,
-            "@type": "DefinedTerm",
-            "name": "Ideal Body Weight",
-            "alternateName": "IBW",
-            "sameAs": "https://en.wikipedia.org/wiki/Ideal_body_weight"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#healthy-weight-range`,
-            "@type": "DefinedTerm",
-            "name": "Healthy Weight Range"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#devine-formula`,
-            "@type": "DefinedTerm",
-            "name": "Devine Formula"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#robinson-formula`,
-            "@type": "DefinedTerm",
-            "name": "Robinson Formula"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#hamwi-formula`,
-            "@type": "DefinedTerm",
-            "name": "Hamwi Formula"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#adjusted-body-weight`,
-            "@type": "DefinedTerm",
-            "name": "Adjusted Body Weight"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#percent-ideal-body-weight`,
-            "@type": "DefinedTerm",
-            "name": "Percent Ideal Body Weight"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#body-mass-index`,
-            "@type": "DefinedTerm",
-            "name": "Body Mass Index",
-            "alternateName": "BMI",
-            "sameAs": "https://en.wikipedia.org/wiki/Body_mass_index"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#pediatrics`,
-            "@type": "DefinedTerm",
-            "name": "Pediatrics",
-            "sameAs": "https://en.wikipedia.org/wiki/Pediatrics"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#height`,
-            "@type": "DefinedTerm",
-            "name": "Height",
-            "sameAs": "https://en.wikipedia.org/wiki/Human_height"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#weight`,
-            "@type": "DefinedTerm",
-            "name": "Body Weight",
-            "sameAs": "https://en.wikipedia.org/wiki/Human_body_weight"
-        },
-        {
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#sex`,
-            "@type": "DefinedTerm",
-            "name": "Biological Sex",
-            "sameAs": "https://en.wikipedia.org/wiki/Sex"
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#breadcrumb`,
-            "itemListElement": [
-                {
-                    "@type": "ListItem",
-                    "position": 1,
-                    "name": "Home",
-                    "item": `${BASE_URL}/`
-                },
-                {
-                    "@type": "ListItem",
-                    "position": 2,
-                    "name": "Ideal Body Weight Calculator",
-                    "item": `${BASE_URL}/ideal-body-weight-calculator`
-                }
-            ]
-        },
-        {
-            "@type": "FAQPage",
-            "@id": `${BASE_URL}/ideal-body-weight-calculator#faq`,
-            "mainEntity": [
-                {
-                    "@type": "Question",
-                    "name": "What is the definition of ideal body weight?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Ideal body weight is an estimate of a healthy body weight based on your height and sex. It was originally developed to calculate medical drug doses, not to set a strict aesthetic goal. Formulas like Devine and Robinson provide an estimate of what someone of your height might weigh with a standard body composition."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "How accurate are ideal body weight calculation formulas?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "The Devine and Robinson formulas were built for average adult proportions and work best within typical height ranges (5 ft to 6 ft). They do not measure body composition, muscle mass, frame size, or age. For that reason, they should be used as a reference point alongside the BMI healthy weight range (18.5–24.9), which allows for healthy individual variation."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "What is the difference between Devine, Robinson, and Hamwi formulas?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Devine (1974) is the most widely used in clinical pharmacology and medicine. Robinson (1983) modified Devine based on empirical data, resulting in slightly higher estimates for women and slightly lower for men. Hamwi (1964) is a rule of thumb originally created for diabetic diets. All three give similar results (usually within 2–4 kg / 5–9 lbs of each other)."
-                    }
-                },
-                {
-                    "@type": "Question",
-                    "name": "Is ideal body weight calculation better than BMI?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Neither is universally better; they serve different purposes. BMI provides a broad healthy weight range (BMI 18.5 to 24.9) that accounts for natural variation in frame and muscle. The Devine formula gives a single target weight, useful for clinical dosing. We recommend using the BMI healthy weight range shown above alongside the IBW estimate for a fuller picture."
-                    }
-                }
-            ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculadora de peso ideal"
         }
-    ]
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
+      "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#tool",
+      "name": "Calculadora de peso ideal",
+      "url": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator",
+      "description": "Calcula tu peso ideal en kg con las fórmulas de Devine, Robinson, Miller y Hamwi. Incluye peso corporal ajustado para hombres y mujeres.",
+      "inLanguage": "es",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Web",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "publisher": {
+        "@id": "https://heightcomparisoncalculator.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://heightcomparisoncalculator.com/es/ideal-body-weight-calculator#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la definición de peso corporal ideal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Peso Corporal Ideal (IBW) es una estimación clínica del rango de peso asociado con el menor riesgo de enfermedades crónicas y los mejores resultados generales de salud para una estatura y sexo específicos. Se desarrolló inicialmente para estandarizar la dosificación farmacológica, pero hoy se emplea ampliamente en ámbitos de salud y bienestar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tan precisas son las fórmulas de cálculo del peso corporal ideal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Son estimaciones estadísticas útiles, pero con limitaciones importantes. Las fórmulas de IBW no distinguen entre masa muscular y grasa corporal. Un deportista con gran musculatura puede pesar más que su peso \"ideal\" y gozar de una salud óptima. Deben utilizarse como uno de varios indicadores de salud, nunca como la última palabra sobre su bienestar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la diferencia entre las fórmulas de Devine, Robinson y Hamwi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La fórmula de Devine es la más utilizada en entornos médicos. Robinson desarrolló un modelo ligeramente más bajo orientado a personas de gran estatura. Hamwi es una fórmula más tradicional frecuentemente aplicada en asesoría nutricional. La mayoría de las personas obtienen el resultado más representativo analizando el rango promedio que arrojan las tres."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es el cálculo del peso corporal ideal mejor que el IMC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ninguno es perfecto. El IMC proporciona una categoría (bajo peso, normal, etc.), mientras que el IBW ofrece un valor de peso específico. El IBW suele ser más intuitivo para el usuario, pero al igual que el IMC, no puede evaluar la composición corporal (proporción entre músculo y grasa)."
+          }
+        }
+      ]
+    }
+  ]
 };
