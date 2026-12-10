@@ -95,8 +95,9 @@ export async function POST(req: NextRequest) {
     };
     const targetLangName = targetLocaleName || localeMap[targetLocale] || targetLocale;
 
-    // High-performance models (Google Gemini 2.5 Flash as primary paid model)
+    // High-performance models (Anthropic Claude Sonnet 5.5 as primary paid model)
     const MODELS_TO_TRY = [
+      "anthropic/claude-sonnet-5.5",
       "google/gemini-2.5-flash",
       "deepseek/deepseek-chat",
       "openai/gpt-4o-mini",
