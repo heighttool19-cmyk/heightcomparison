@@ -12,7 +12,7 @@
  */
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { PortableTextBlock } from "@portabletext/types";
 
 import { client } from "@/sanity/lib/client";
@@ -22,14 +22,17 @@ import type { Post, TocHeading } from "@/sanity/lib/types";
 import CustomPortableText from "@/components/blog/CustomPortableText";
 import TableOfContents from "@/components/blog/TableOfContents";
 import JsonLd from "@/components/common/JsonLd";
-import { formatLocalizedDate as formatDate } from "@/i18n/config";
+import { ALL_LOCALE_CODES, formatLocalizedDate as formatDate } from "@/i18n/config";
 
 export async function generateStaticParams() {
   try {
     const posts = await client.fetch<{ slug: string }[]>(allPostSlugsQuery);
-    return posts.map((post) => ({
-      slug: post.slug,
-    }));
+    return ALL_LOCALE_CODES.flatMap((locale) =>
+      posts.map((post) => ({
+        locale,
+        slug: post.slug,
+      }))
+    );
   } catch (error) {
     console.error("Error generating static params for blog:", error);
     return [];
@@ -84,6 +87,7 @@ function extractHeadings(body: PortableTextBlock[]): TocHeading[] {
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string; locale?: string }> }) {
   const { slug, locale } = await params;
   const currentLocale = locale || "en";
+  setRequestLocale(currentLocale);
   const t = await getTranslations({ locale: currentLocale, namespace: "blogPost" });
   const post = await client.fetch<Post | null>(postBySlugQuery, { slug, locale: currentLocale });
 
